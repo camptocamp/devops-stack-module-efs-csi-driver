@@ -1,6 +1,6 @@
 dependencies:
 - name: aws-efs-csi-driver
   repository: https://kubernetes-sigs.github.io/aws-efs-csi-driver/
-  version: 3.0.8
-digest: sha256:7d569a868e6f276c572abc4ace1e21a4d71b4d3978a97ef9c39205d4c4efe6f3
-generated: "2024-08-20T07:05:08.421902833Z"
+  version: 5.0.0
+digest: sha256:d62079c0047f010a5557aff0de0c6af02c868c39822a847223a962ead3b97f78
+generated: "2026-12-11T07:08:47.268196542Z"
